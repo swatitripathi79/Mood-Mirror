@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mood Mirror - Daily Mood Checker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="app">
+    <h1>🌈 Mood Mirror</h1>
+    <p class="subtitle">Daily Mood Checker</p>
+
+    <div class="mood-buttons">
+      <button class="mood-btn" data-mood="happy">😊 Happy</button>
+      <button class="mood-btn" data-mood="sad">😢 Sad</button>
+      <button class="mood-btn" data-mood="angry">😠 Angry</button>
+      <button class="mood-btn" data-mood="tired">😴 Tired</button>
+      <button class="mood-btn" data-mood="excited">🤩 Excited</button>
+    </div>
+
+    <div class="display fade" id="displayBox">
+      <h2 id="moodTitle">Select your mood</h2>
+      <p id="moodQuote">Your motivational quote will appear here ✨</p>
+    </div>
+
+    <div class="custom-quote-box">
+      <h3>💬 Add Your Own Quote</h3>
+      <input type="text" id="customQuoteInput" placeholder="Write your motivational quote..." />
+      <select id="moodSelect">
+        <option value="happy">Happy</option>
+        <option value="sad">Sad</option>
+        <option value="angry">Angry</option>
+        <option value="tired">Tired</option>
+        <option value="excited">Excited</option>
+      </select>
+      <button id="saveQuoteBtn">Save Quote</button>
+      <p class="note">Saved quotes will be used along with default quotes 🎯</p>
+    </div>
+
+    <button id="resetBtn" class="reset-btn">Reset Mood</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
